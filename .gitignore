@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+results/
+final_model/
+*.pt
+*.pkl
+.DS_Store
